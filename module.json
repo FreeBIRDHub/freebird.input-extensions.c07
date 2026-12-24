@@ -1,0 +1,62 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube.csv",
+      "rows_written": 7,
+      "semantic_type": "cube",
+      "sha256": "94886e539528381006024d921cbc4b6de1cc64708ee84c00e883c71111bdbd13",
+      "source_file": "artefacts/smcubes_artefacts/cube.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_relationship.csv",
+      "semantic_type": "cube_relationship",
+      "source_file": "artefacts/smcubes_artefacts/cube_relationship.csv",
+      "rows_written": 11,
+      "sha256": "634a4a1c7bb08d4079788d818be48a37cd58ea90b132a03c85e9052288d97e22"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item.csv",
+      "rows_written": 100,
+      "semantic_type": "cube_structure_item",
+      "sha256": "2464b8ce9f567121bd674373a302e97d265adace83a72de4f3560d8dd228c583",
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item_relationship.csv",
+      "semantic_type": "cube_structure_item_relationship",
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item_relationship.csv",
+      "rows_written": 44,
+      "sha256": "3457936b1c324de92b30bc98547e5e949250a32b2a7d107483cf72d5ead694b0"
+    }
+  ],
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.input-layer.eil",
+      "freebird.reference-definitions.c07",
+      "freebird.reference-definition-extensions.c07"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.input-layer.eil": "v1.3.0",
+    "freebird.reference-definition-extensions.c07": "v1.3.0",
+    "freebird.reference-definitions.c07": "v1.3.0"
+  },
+  "description": "Seven C 07.00.a counterparty and credit-risk exposure input cubes from OpenSINT_COREP_SMC2.",
+  "module_id": "freebird.input-extensions.c07",
+  "module_type": "input_layer",
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.input-extensions.c07"
+  },
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0"
+}

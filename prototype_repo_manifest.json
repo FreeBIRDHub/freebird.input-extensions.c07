@@ -1,0 +1,44 @@
+{
+  "dependency_resolution": "recursive",
+  "modules": [
+    {
+      "module_id": "freebird.input-extensions.c07",
+      "path": ".",
+      "version": "v1.3.0"
+    },
+    {
+      "module_id": "freebird.input-layer.eil",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "9955487417880ef1da692513277766745580d6d6",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.input-layer.eil"
+      },
+      "version": "v1.3.0"
+    },
+    {
+      "module_id": "freebird.reference-definition-extensions.c07",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "74255fe52590cf256fabab92b31a4aee95e84176",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-definition-extensions.c07"
+      },
+      "version": "v1.3.0"
+    },
+    {
+      "module_id": "freebird.reference-definitions.c07",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "0b4609b3652d069f0945d64b1ad341544736bbfe",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-definitions.c07"
+      },
+      "version": "v1.3.0"
+    }
+  ],
+  "publication_release": "v1.3.0",
+  "root_module_id": "freebird.input-extensions.c07",
+  "schema_version": 2,
+  "smcubes_standard": "2.0"
+}
